@@ -17,6 +17,54 @@ Podvexa 是一个原生 HarmonyOS（ArkTS / ArkUI）蓝牙耳机管理应用：�
 
 iOS 专属功能、跨应用悬浮窗，以及个别依赖 Apple 私有协议的功能不在本仓库范围内。
 
+## 界面截图
+
+以下截图来自应用实际界面；部分截图来自模拟器，电量数字仅用于展示。
+
+### 首页、设备发现与设置
+
+| 首页 | 设备发现 | 已连接状态 | 设置 |
+| --- | --- | --- | --- |
+| ![首页](screenshots/01-home.png) | ![设备发现](screenshots/features/device-discovery.jpg) | ![已连接状态](screenshots/features/connected-home.jpg) | ![设置](screenshots/features/settings.jpg) |
+
+### 连接弹窗与 11 款皮肤
+
+| 连接弹窗预览 | 连接后自动弹出 | 型号与电量卡片 |
+| --- | --- | --- |
+| ![连接弹窗预览](screenshots/features/popup-preview.jpg) | ![连接后自动弹出](screenshots/features/popup-auto-connect.jpg) | ![型号与电量卡片](screenshots/features/popup-model-artwork.jpg) |
+
+| 皮肤列表 | 11 款皮肤总览 |
+| --- | --- |
+| ![皮肤列表](screenshots/features/skins-gallery.jpg) | ![11 款皮肤总览](screenshots/features/skins-overview.png) |
+
+### 桌面小组件与首页公告
+
+| 桌面小组件 | 添加小组件 | 小组件配置 | 充电盒电量 |
+| --- | --- | --- | --- |
+| ![桌面小组件](screenshots/features/widget-home.jpg) | ![添加小组件](screenshots/features/widget-added.jpg) | ![小组件配置](screenshots/features/widget-config.jpg) | ![充电盒电量](screenshots/features/widget-battery.jpg) |
+
+| 首页公告 | 公告详情 |
+| --- | --- |
+| ![首页公告](screenshots/features/notice-home.jpg) | ![公告详情](screenshots/features/notice-detail.jpg) |
+
+### 账号与隐私
+
+| 登录 | 注册 | 未登录时的设备页提示 |
+| --- | --- | --- |
+| ![登录](screenshots/features/login.jpg) | ![注册](screenshots/features/register.jpg) | ![未登录时的设备页提示](screenshots/features/login-gate.jpg) |
+
+| 首次启动隐私同意 | 系统权限说明 | 隐私政策 |
+| --- | --- | --- |
+| ![首次启动隐私同意](screenshots/features/consent.jpg) | ![系统权限说明](screenshots/features/permission.jpg) | ![隐私政策](screenshots/features/privacy-policy.jpg) |
+
+### 桌面弹窗模式
+
+需要配合华为智慧生活的蓝牙连接自动化使用。
+
+| 桌面弹窗 | 弹窗设置 |
+| --- | --- |
+| ![桌面弹窗](screenshots/features/desktop-popup-home.jpg) | ![弹窗设置](screenshots/features/desktop-popup-settings.jpg) |
+
 ## 项目结构
 
 | 路径 | 内容 |
