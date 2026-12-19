@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Podvexa 鸿蒙版：发现、连接与管理你的蓝牙耳机"
+    },
+    {
+      "name": "entryability_desc",
+      "value": "Podvexa 蓝牙耳机电量与控制"
+    },
+    {
+      "name": "entryability_label",
+      "value": "Podvexa"
+    },
+    {
+      "name": "bluetooth_reason",
+      "value": "用于发现 AirPods、读取电量并连接耳机调整设置"
+    },
+    {
+      "name": "pods_widget_name",
+      "value": "耳机电量"
+    },
+    {
+      "name": "pods_widget_desc",
+      "value": "查看最近同步的 AirPods 电量，点击打开皮肤卡片"
+    },
+    {
+      "name": "float_view_reason",
+      "value": "用于在手机桌面显示耳机连接与电量闪控窗"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Podvexa 鸿蒙版：发现、连接与管理你的蓝牙耳机"
+    },
+    {
+      "name": "entryability_desc",
+      "value": "Podvexa 蓝牙耳机电量与控制"
+    },
+    {
+      "name": "entryability_label",
+      "value": "Podvexa"
+    }
+  ]
+}

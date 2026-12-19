@@ -1,0 +1,83 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "EntryAbility",
+    "deviceTypes": [
+      "phone"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "EntryAbility",
+        "launchType": "singleton",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:entryability_desc",
+        "icon": "$media:layered_image",
+        "label": "$string:entryability_label",
+        "startWindowIcon": "$media:podvexa_icon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "backgroundModes": [
+          "bluetoothInteraction"
+        ],
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "ohos.want.action.home"
+            ]
+          }
+        ]
+      }
+    ],
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.KEEP_BACKGROUND_RUNNING"
+      },
+      {
+        "name": "ohos.permission.INTERNET"
+      },
+      {
+        "name": "ohos.permission.ACCESS_BLUETOOTH",
+        "reason": "$string:bluetooth_reason",
+        "usedScene": {
+          "abilities": [
+            "EntryAbility",
+            "PodsFormAbility",
+            "PodsPartnerAbility"
+          ],
+          "when": "inuse"
+        }
+      }
+    ],
+    "extensionAbilities": [
+      {
+        "name": "PodsFormAbility",
+        "srcEntry": "./ets/widget/PodsFormAbility.ets",
+        "type": "form",
+        "label": "$string:pods_widget_name",
+        "description": "$string:pods_widget_desc",
+        "icon": "$media:layered_image",
+        "exported": true,
+        "metadata": [
+          {
+            "name": "ohos.extension.form",
+            "resource": "$profile:pods_form_config"
+          }
+        ]
+      },
+      {
+        "name": "PodsPartnerAbility",
+        "srcEntry": "./ets/display/PodsPartnerAbility.ets",
+        "type": "partnerAgent",
+        "exported": true
+      }
+    ]
+  }
+}

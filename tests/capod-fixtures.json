@@ -1,0 +1,294 @@
+[
+  {
+    "source": "AirPodsPro2Test.kt",
+    "index": 0,
+    "hex": "07190114205588F9510004205003CAD5C9AC0FFA8478945A4DDFF5",
+    "expected": {
+      "left": 80,
+      "right": 80,
+      "caseBattery": 90,
+      "leftInEar": false,
+      "rightInEar": false,
+      "leftCharging": true,
+      "rightCharging": true,
+      "caseCharging": true
+    }
+  },
+  {
+    "source": "AirPodsPro2Test.kt",
+    "index": 1,
+    "hex": "07190114202B9A8F0100040F261AC42BFA2FB9B608CD60CBDF75AB",
+    "expected": {
+      "left": 100,
+      "right": 90,
+      "caseBattery": -1,
+      "leftInEar": true,
+      "rightInEar": true,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 0,
+    "hex": "0719010E2054AAB5310000E00CA78A604BD37DF4604F2C73E9A7F4",
+    "expected": {
+      "left": 100,
+      "right": 100,
+      "caseBattery": 50,
+      "leftCharging": true,
+      "rightCharging": true,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 1,
+    "hex": "0719010E2000F38F02000479C63FF9C315D911A13CB15866B98B67",
+    "expected": {
+      "left": -1,
+      "right": 30,
+      "caseBattery": -1,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 3,
+    "hex": "0719010E2054AAB5310000E00CA78A604BD37DF4604F2C73E9A7F4",
+    "expected": {
+      "caseBattery": 50
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 4,
+    "hex": "0719010e202b668f01000500000000000000000000000000000000",
+    "expected": {
+      "left": 60,
+      "right": 60,
+      "caseBattery": -1,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 5,
+    "hex": "0719010e202b668f01000500000000000000000000000000000000",
+    "expected": {
+      "left": 60,
+      "right": 60,
+      "caseBattery": -1,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 6,
+    "hex": "0719010e202b668f01000400000000000000000000000000000000",
+    "expected": {
+      "left": 60,
+      "right": 60,
+      "caseBattery": -1,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 7,
+    "hex": "0719010e200b668f01000500000000000000000000000000000000",
+    "expected": {
+      "left": 60,
+      "right": 60,
+      "caseBattery": -1,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 8,
+    "hex": "0719010e2003668f01000500000000000000000000000000000000",
+    "expected": {
+      "left": 60,
+      "right": 60,
+      "caseBattery": -1,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 9,
+    "hex": "0719010e2001668f01000500000000000000000000000000000000",
+    "expected": {
+      "left": 60,
+      "right": 60,
+      "caseBattery": -1,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 10,
+    "hex": "0719010e2009668f01000500000000000000000000000000000000",
+    "expected": {
+      "left": 60,
+      "right": 60,
+      "caseBattery": -1,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 11,
+    "hex": "0719010e2053669653000500000000000000000000000000000000",
+    "expected": {
+      "left": 60,
+      "right": 60,
+      "caseBattery": 60,
+      "leftCharging": false,
+      "rightCharging": true,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 12,
+    "hex": "0719010e203366a602000500000000000000000000000000000000",
+    "expected": {
+      "left": 60,
+      "right": 60,
+      "caseBattery": 60,
+      "leftCharging": false,
+      "rightCharging": true,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 14,
+    "hex": "071901022055AA563100006FE4DF10AF106081033B76D9C7112288",
+    "expected": {
+      "left": 100,
+      "right": 100,
+      "caseBattery": 60,
+      "leftCharging": false,
+      "rightCharging": true,
+      "caseCharging": true
+    }
+  },
+  {
+    "source": "AirPodsProTest.kt",
+    "index": 15,
+    "hex": "0719010E200BF98F0300055B59674CF7F3EF01BAF4921B26E49040",
+    "expected": {
+      "left": -1,
+      "right": 90,
+      "caseBattery": -1,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsGen2Test.kt",
+    "index": 0,
+    "hex": "0719010F2002F98F010005F27E14E0540A53695B7DF2151FD7B112",
+    "expected": {
+      "left": -1,
+      "right": 90,
+      "caseBattery": -1,
+      "leftInEar": false,
+      "rightInEar": true,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsMaxTest.kt",
+    "index": 0,
+    "hex": "0719010A20620480010F400D705016F2408316BF1016349B7484E8",
+    "expected": {
+      "left": 40,
+      "leftCharging": false
+    }
+  },
+  {
+    "source": "AirPodsMaxTest.kt",
+    "index": 1,
+    "hex": "0719010A20020580040F44A7609BF83CFDB1D81C61EA8260A32C4E",
+    "expected": {
+      "left": 50,
+      "leftCharging": false
+    }
+  },
+  {
+    "source": "AirPodsMaxTest.kt",
+    "index": 2,
+    "hex": "0719010A202307800303651F2832D0D97143009A40E76BEA6C2CFB",
+    "expected": {
+      "left": 70,
+      "leftCharging": false
+    }
+  },
+  {
+    "source": "AirPodsPro3Test.kt",
+    "index": 0,
+    "hex": "07190127200B998F110004BDA73BFF2D8A3CAF9B1A7C74B7A9D1C3",
+    "expected": {
+      "left": 90,
+      "right": 90,
+      "caseBattery": -1,
+      "leftInEar": true,
+      "rightInEar": true,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsPro3Test.kt",
+    "index": 1,
+    "hex": "071901272053AA98320005490AB8BF8E29D870120DA70CCE775600",
+    "expected": {
+      "left": 100,
+      "right": 100,
+      "caseBattery": 80,
+      "leftInEar": true,
+      "rightInEar": false,
+      "leftCharging": false,
+      "rightCharging": true,
+      "caseCharging": false
+    }
+  },
+  {
+    "source": "AirPodsPro3Test.kt",
+    "index": 2,
+    "hex": "07190127200B998F11000543A8851707FF41622CFE5E20081A5240",
+    "expected": {
+      "caseBattery": -1,
+      "leftInEar": true,
+      "rightInEar": true,
+      "leftCharging": false,
+      "rightCharging": false,
+      "caseCharging": false
+    }
+  }
+]

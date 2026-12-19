@@ -1,0 +1,39 @@
+{
+  "dataProcess": [
+    {
+      "dataType": "Identifiers",
+      "dataLabels": [
+        { "label": "MAC", "purposes": ["App functionality"] },
+        { "label": "User identifiers", "purposes": ["App functionality"] }
+      ]
+    },
+    {
+      "dataType": "Device information",
+      "dataLabels": [
+        { "label": "Device status", "purposes": ["App functionality"] },
+        { "label": "Other device information", "purposes": ["App functionality"] },
+        { "label": "IP address", "purposes": ["App functionality"] }
+      ]
+    },
+    {
+      "dataType": "Basic information",
+      "dataLabels": [
+        { "label": "Account information", "purposes": ["App functionality"] },
+        { "label": "Phone number", "purposes": ["App functionality"] },
+        { "label": "Email address", "purposes": ["App functionality"] },
+        { "label": "Other personal information", "purposes": ["App functionality"] }
+      ]
+    },
+    {
+      "dataType": "App information",
+      "dataLabels": [
+        { "label": "App settings", "purposes": ["App functionality"] },
+        { "label": "Basic app information", "purposes": ["App functionality"] },
+        { "label": "App run logs", "purposes": ["App functionality"] }
+      ]
+    }
+  ],
+  "specialAPIs": [
+    { "apiType": "User preferences APIs", "reasons": ["Access preferences data in-app"] }
+  ]
+}

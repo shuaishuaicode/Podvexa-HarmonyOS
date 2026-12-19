@@ -1,0 +1,55 @@
+# Local IDE / SDK configuration
+.DS_Store
+**/.idea/
+**/local.properties
+**/.hvigor/
+**/.preview/
+**/.cxx/
+**/.clangd/
+**/.test/
+**/.appanalyzer/
+
+# Dependencies and generated build outputs
+**/node_modules/
+**/oh_modules/
+**/build/
+*.tsbuildinfo
+*.log
+
+# Signing material and local secrets
+/signing-release/
+**/.sign/
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
+*.key
+*.cer
+*.crt
+*.csr
+*.p7b
+*.mobileprovision
+**/sign-config.json5
+/CloudProgram/cloud-config.json
+
+# Generated installers, captures, previews and promotional media
+*.hap
+*.hsp
+*.app
+/deliverables/
+/test-assets/
+/video-tutorial/
+/Application/screenshots/
+/docs/*.png
+/docs/*.jpg
+/docs/*.jpeg
+
+# Internal working notes, requirement drafts and permission application material
+/docs/
+/requirements/
+/permission-application/
+/reference/
